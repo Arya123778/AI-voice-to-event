@@ -1,0 +1,9 @@
+/* Minimal styling: replace with your own design later. */
+body { font-family: system-ui, sans-serif; margin: 0; background: #f6f7f9; }
+.navbar { display: flex; justify-content: space-between; padding: 12px 24px; background: #1f2937; color: #fff; }
+.navbar a { color: #fff; margin-left: 16px; text-decoration: none; }
+.page { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+.event-card { background: #fff; border-radius: 10px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.recorder button { font-size: 18px; padding: 14px 28px; border-radius: 999px; border: 0; background: #2563eb; color: #fff; cursor: pointer; }
+.error { color: #b91c1c; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }

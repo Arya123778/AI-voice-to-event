@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart        # needed for audio file uploads in FastAPI
+faster-whisper
+spacy
+dateparser
+scikit-learn
+joblib                  # saves/loads the trained intent model
+sqlalchemy
+pydantic-settings
+python-dotenv
+pandas                  # used in ml/ for dataset handling
+# After install run: python -m spacy download en_core_web_sm
